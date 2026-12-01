@@ -80,6 +80,7 @@ export function EventCard({ event }: EventCardProps) {
             src={event.image}
             alt={t("cardImageAlt", { title: event.title })}
             fill
+            quality={90}
             sizes="(max-width: 768px) 100vw, 33vw"
             className="object-cover transition-transform duration-700 group-hover:scale-105 z-0"
           />

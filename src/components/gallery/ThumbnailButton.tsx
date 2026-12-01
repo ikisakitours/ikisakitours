@@ -138,6 +138,7 @@ export function ThumbnailButton({ item, isActive, onClick }: ThumbnailButtonProp
           src={item.src}
           alt={item.alt}
           fill
+          quality={90}
           sizes="64px"
           className={`object-cover ${
             isInstant ? "" : "transition-all duration-700 ease-out"

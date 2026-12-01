@@ -29,6 +29,7 @@ export default {
     },
     newConversation: "新しい会話を始める",
     replyTime: "通常数分以内に返信いたします",
+    clickHere: "ここをクリック",
   },
   Messages: {
     startChatTitle: "新しい会話を始める",

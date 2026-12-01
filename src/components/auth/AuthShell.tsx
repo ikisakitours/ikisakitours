@@ -20,6 +20,7 @@ export function AuthShell({ children, introKey }: AuthShellProps) {
           alt={t(`Intros.${introKey}.imageAlt`)}
           fill
           priority
+          quality={90}
           sizes="100vw"
           className="image-render-visible animate-slow-zoom object-cover"
         />
