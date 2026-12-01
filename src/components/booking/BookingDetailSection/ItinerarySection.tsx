@@ -91,18 +91,28 @@ export default function ItinerarySection({ tour }: ItinerarySectionProps) {
                     <div className="space-y-4 mb-6 border-b border-white/5 pb-6 pt-4">
                       {/* 1. Route Section */}
                       <div>
-                        <h4 className="text-caption font-bold uppercase tracking-[0.25em] text-gold/80 mb-2">
+                        <h4 className="text-caption font-bold uppercase tracking-[0.25em] text-gold/80 mb-3">
                           {t("routeOverview")}
                         </h4>
-                        <div className="flex flex-wrap items-center gap-2">
+                        {/* Mobile: Compact vertical timeline | Desktop: Sleek borderless inline flow */}
+                        <div className="flex flex-col gap-2 border-l border-gold/25 pl-3.5 sm:border-l-0 sm:pl-0 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-2.5 sm:gap-y-2">
                           {day.route.map((loc: string, idx: number) => (
-                            <div key={idx} className="flex items-center gap-2">
-                              <span className="group relative flex items-center gap-2 rounded-xl border border-white/10 bg-white/2 px-3.5 py-1.5 text-body-sm font-medium tracking-wide text-slate-300 backdrop-blur-md transition-all duration-300 hover:border-gold/40 hover:bg-gold/5 hover:text-gold">
-                                <span className="h-1.5 w-1.5 rounded-full bg-gold/50 transition-colors group-hover:bg-gold"></span>
+                            <div key={idx} className="relative flex items-center gap-2.5">
+                              <span
+                                className={`h-1.5 w-1.5 shrink-0 rounded-full ${
+                                  idx === 0 || idx === day.route.length - 1
+                                    ? "bg-gold shadow-[0_0_8px_rgba(197,160,89,0.6)]"
+                                    : "bg-gold/50"
+                                } -left-[17.5px] absolute sm:static`}
+                              />
+                              <span className="text-body-sm font-medium tracking-wide text-slate-200 leading-snug">
                                 {loc}
                               </span>
                               {idx < day.route.length - 1 && (
-                                <ArrowRight className="h-3 w-3 shrink-0 text-gold/60 mx-1" strokeWidth={4} />
+                                <ArrowRight
+                                  className="hidden sm:inline-block h-3.5 w-3.5 shrink-0 text-gold/50"
+                                  strokeWidth={2}
+                                />
                               )}
                             </div>
                           ))}

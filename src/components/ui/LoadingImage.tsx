@@ -43,6 +43,7 @@ export function LoadingImage({
   wrapperClassName = "",
   isSmall = false,
   watermarkClassName = "text-3xl sm:text-3xl bottom-3 right-4",
+  quality = 90,
   ...props
 }: LoadingImageProps) {
   const imageKey = typeof src === "string" ? src : (src as StaticImageData).src;
@@ -165,6 +166,7 @@ export function LoadingImage({
       <Image
         src={src}
         alt={alt || "Ikisaki Tours Sri Lanka - Private Tours & Chauffeur Services"}
+        quality={quality}
         className={`${className} ${
           isInstant ? "" : "transition-all duration-[1.2s] ease-[cubic-bezier(0.25,1,0.5,1)]"
         } ${isLoading ? "opacity-0 scale-100 blur-none" : "opacity-100 scale-100 blur-0"}`}

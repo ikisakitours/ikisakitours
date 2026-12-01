@@ -28,6 +28,7 @@ export default {
     },
     newConversation: "New Conversation",
     replyTime: "We typically reply in a few minutes",
+    clickHere: "Click here",
   },
   Messages: {
     startChatTitle: "Start a new chat",

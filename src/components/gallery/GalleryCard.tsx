@@ -20,7 +20,8 @@ export function GalleryCard({ item, priority, onSelect }: GalleryCardProps) {
         alt={item.alt}
         fill
         priority={priority}
-        sizes="(min-width: 1024px) 260px, (min-width: 768px) 33vw, 50vw"
+        quality={90}
+        sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
         className="image-render-visible object-cover grayscale-50 group-hover:scale-110 group-hover:grayscale-0 group-focus-visible:scale-110 group-focus-visible:grayscale-0"
         wrapperClassName="w-full h-full"
       />

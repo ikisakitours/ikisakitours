@@ -216,6 +216,7 @@ export function ImageSlider({
               src={currentSlide.image}
               alt={currentSlide.alt || "Slider Image"}
               fill
+              quality={90}
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
               priority={currentIndex === 0}
